@@ -33,7 +33,7 @@ export const projects: Project[] = [
     stack: ["C#", ".NET", "WPF"],
     year: 2025,
     highlight: "Translation into 7 languages · Custom color picker · Automatic palette generation",
-    links: { repo: "https://github.com/MarkusHarnusek/Palette-Picker" },
+    links: { repo: "https://github.com/MarkusHarnusek/palette-picker" },
     featured: false,
   },
   {
@@ -44,7 +44,10 @@ export const projects: Project[] = [
     stack: ["React", "TypeScript", "CSS"],
     year: 2025,
     highlight: "Calculation Blocks · Warning, Error, Info & more custom callouts · Graphics · Math",
-    links: { repo: "https://github.com/MarkusHarnusek/MarkDownConverter" },
+    links: { 
+      repo: "https://github.com/MarkusHarnusek/markdownconverter",
+      demo: "https://markusharnusek.github.io/markdownconverter/",
+    },
     featured: false,
   },
   {
@@ -55,7 +58,7 @@ export const projects: Project[] = [
     stack: ["C#", ".NET", "WPF"],
     year: 2025,
     highlight: "Highly configurable appearance position and time & date format",
-    links: { repo: "https://github.com/MarkusHarnusek/WinWid" },
+    links: { repo: "https://github.com/MarkusHarnusek/winwid" },
     featured: false,
   },
 ];
